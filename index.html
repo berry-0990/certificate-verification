@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Certificate Verification</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #eef2f3, #dfe9f3);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .card {
+      background: white;
+      padding: 40px;
+      width: 400px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      font-size: 16px;
+    }
+    button {
+      margin-top: 20px;
+      width: 100%;
+      padding: 12px;
+      background: #000;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 6px;
+    }
+    .error {
+      color: red;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h2>CERTIFICATE VERIFICATION SYSTEM</h2>
+  <input type="text" id="code" placeholder="Enter Certificate Code">
+  <button onclick="verify()">Verify</button>
+  <div class="error" id="error"></div>
+</div>
+
+<script>
+  function verify() {
+    const code = document.getElementById("code").value;
+    if (code === "3da9d1e") {
+      window.location.href = "result.html";
+    } else {
+      document.getElementById("error").innerText = "Invalid Certificate Code";
+    }
+  }
+</script>
+
+</body>
+</html>
